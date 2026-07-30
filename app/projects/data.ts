@@ -3,7 +3,6 @@ export type Project = {
   title: string;
   englishTitle: string;
   type: string;
-  intro: string;
   role: string;
   slides: {
     label: string;
@@ -20,7 +19,6 @@ export const projects: Project[] = [
     title: "艺人 Casting Card",
     englishTitle: "Casting Card Design",
     type: "Graphic Design",
-    intro: "面向艺人宣传与项目沟通的视觉卡片设计，强调人物识别、项目信息与品牌标识的清晰层级。",
     role: "视觉排版 / 信息层级 / 图片编排",
     slides: [
       { label: "Casting Card 总览", note: "陈粒、房东的猫与锤娜丽莎三张艺人卡片", format: "3 张竖图", mockup: "gallery", images: ["/projects/casting/chen-li.webp", "/projects/casting/fangdong-de-mao.webp", "/projects/casting/chui-na-li-sha.webp"] },
@@ -35,7 +33,6 @@ export const projects: Project[] = [
     title: "校园冬日音乐节",
     englishTitle: "CAFA Winter Flash Music Festival",
     type: "Poster Series",
-    intro: "为校园冬日音乐节创作的一组系列海报，以乐器、节奏与复古印刷质感构成统一而有变化的视觉语言。",
     role: "概念发展 / 插画 / 海报排版",
     slides: [
       { label: "系列总览", note: "三张校园冬日音乐节系列海报", format: "3 张竖图", mockup: "gallery", images: ["/projects/music/poster-01.webp", "/projects/music/poster-02.webp", "/projects/music/poster-03.webp"] },
@@ -50,7 +47,6 @@ export const projects: Project[] = [
     title: "公众号内容设计",
     englishTitle: "WeChat Editorial Content",
     type: "Editorial Design",
-    intro: "公众号展览推文与新闻报道编辑，涉及长图信息组织、图文节奏、现场图片筛选与移动端阅读体验。",
     role: "内容编辑 / 版式设计 / 新闻图文编排",
     slides: [
       { label: "新闻编辑", note: "LINK2026 新闻推文的开篇、中段与结尾", format: "3 张竖向截屏", mockup: "phones", images: ["/projects/wechat/article-02.webp", "/projects/wechat/article-03.webp", "/projects/wechat/article-05.webp"] },
@@ -63,7 +59,6 @@ export const projects: Project[] = [
     title: "上生新所——空中花园设计（课程作业）",
     englishTitle: "Hanging Garden",
     type: "Spatial Design",
-    intro: "上生新所至地铁站空中廊桥设计。项目围绕场地连接、周边环境、人群行为与环形廊桥空间展开。",
     role: "周边环境基础建模 / 效果图 / 爆炸图 / 人群与场地分析",
     slides: [
       { label: "项目主视觉", note: "空中花园项目主视觉与空间关系", format: "横图", images: ["/projects/hanging/hero.webp"] },
@@ -77,7 +72,6 @@ export const projects: Project[] = [
     title: "时尚摄影",
     englishTitle: "Fashion Photography",
     type: "Photography",
-    intro: "围绕服装、人物与建筑环境展开的时尚摄影练习，通过自然光、空间尺度与造型细节呈现人物状态。",
     role: "摄影 / 构图 / 现场执行 / 后期",
     slides: [
       { label: "Editorial Look 01", note: "人物与建筑空间系列", format: "横图", mockup: "gallery", images: ["/projects/photo/look-01.webp"] },
