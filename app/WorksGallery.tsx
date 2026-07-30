@@ -104,7 +104,6 @@ export function WorksGallery({ projects }: { projects: Project[] }) {
 
               <div className="project-expand" id={`gallery-${project.slug}`}>
                 <div className="expand-meta">
-                  <p>{project.intro}</p>
                   <span>{project.role}</span>
                 </div>
                 <div className="project-gallery-groups">
